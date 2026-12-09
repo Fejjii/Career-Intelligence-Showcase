@@ -1,4 +1,4 @@
-<h1 align="center">AI Career Intelligence Assistant</h1>
+<p align="center"><img src="screenshots/00-banner.png" alt="AI Career Intelligence Assistant: Career advice you can check." width="100%"></p>
 
 <p align="center">
 <img alt="Python" src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white">
